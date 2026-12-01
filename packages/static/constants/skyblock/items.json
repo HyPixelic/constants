@@ -14656,6 +14656,18 @@
       "id": "VILLAGER_DOLL"
     },
     {
+      "material": "MAP",
+      "name": "Hub Fishing Challenge Flyer",
+      "category": "MEMENTO",
+      "tier": "SPECIAL",
+      "description": "%%dark_gray%%%%italic%%A poster that was stuck up by the Fishing Outpost. The paper is crinkled from the sea spray.",
+      "museum": true,
+      "item_specific": {
+        "memorable_event_key": "bits_and_baits"
+      },
+      "id": "HUB_FISHING_CHALLENGE_FLYER"
+    },
+    {
       "material": "SKULL_ITEM",
       "durability": 3,
       "skin": {
