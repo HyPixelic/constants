@@ -1,6 +1,6 @@
 {
   "success": true,
-  "version": "0.27.3.28",
+  "version": "0.28.0.2",
   "collections": {
     "FARMING": {
       "name": "Farming",
@@ -187,6 +187,7 @@
               "unlocks": [
                 "Enchanted Carrot Recipe",
                 "Personal Farming Compactor 4000 Recipe",
+                "Box of Carrot Bait Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -650,7 +651,7 @@
               "tier": 3,
               "amountRequired": 250,
               "unlocks": [
-                "Enchanted Pumpkin Recipe",
+                "Spooky Bait Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -658,8 +659,8 @@
               "tier": 4,
               "amountRequired": 1000,
               "unlocks": [
-                "Spooky Bait Recipe",
-                "Cubism Exp Discount (-25%)",
+                "Enchanted Pumpkin Recipe",
+                "Box of Spooky Bait Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1043,7 +1044,7 @@
               "tier": 8,
               "amountRequired": 25000,
               "unlocks": [
-                "Pet Luck Potion Recipe",
+                "Pet Growth Potion Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1577,7 +1578,7 @@
               "tier": 9,
               "amountRequired": 50000,
               "unlocks": [
-                "Pigman Sword Recipe",
+                "Piglin Sword Recipe",
                 "+4 SkyBlock XP"
               ]
             }
@@ -1668,7 +1669,7 @@
       "items": {
         "INK_SACK:4": {
           "name": "Lapis Lazuli",
-          "maxTiers": 10,
+          "maxTiers": 9,
           "tiers": [
             {
               "tier": 1,
@@ -1682,32 +1683,35 @@
               "tier": 2,
               "amountRequired": 500,
               "unlocks": [
+                "Enchanted Lapis Lazuli Recipe",
                 "Experience Bottle Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 3,
-              "amountRequired": 1000,
+              "amountRequired": 1250,
               "unlocks": [
-                "Lapis Pickaxe Recipe",
-                "Experience Exp Discount (-25%)",
+                "Lapis Helmet Recipe",
+                "Lapis Chestplate Recipe",
+                "Lapis Leggings Recipe",
+                "Lapis Boots Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 4,
-              "amountRequired": 2000,
+              "amountRequired": 5000,
               "unlocks": [
-                "Enchanted Lapis Lazuli Recipe",
+                "Grand Experience Bottle Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 5,
-              "amountRequired": 10000,
+              "amountRequired": 12500,
               "unlocks": [
-                "Grand Experience Bottle Recipe",
+                "Experience Ring Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1715,7 +1719,7 @@
               "tier": 6,
               "amountRequired": 25000,
               "unlocks": [
-                "Experience Potion Recipe",
+                "Lazulian Brain Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1724,12 +1728,13 @@
               "amountRequired": 50000,
               "unlocks": [
                 "Enchanted Lapis Lazuli Block Recipe",
+                "Experience Artifact Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 8,
-              "amountRequired": 100000,
+              "amountRequired": 125000,
               "unlocks": [
                 "Titanic Experience Bottle Recipe",
                 "+4 SkyBlock XP"
@@ -1737,14 +1742,6 @@
             },
             {
               "tier": 9,
-              "amountRequired": 150000,
-              "unlocks": [
-                "Experience Artifact Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 10,
               "amountRequired": 250000,
               "unlocks": [
                 "Textbook Recipe",
@@ -1770,6 +1767,7 @@
               "amountRequired": 250,
               "unlocks": [
                 "Enchanted Redstone Dust Recipe",
+                "Personal Mining Compactor 4000 Recipe",
                 "+6 Accessory Bag Slots",
                 "+4 SkyBlock XP"
               ]
@@ -1778,7 +1776,6 @@
               "tier": 3,
               "amountRequired": 750,
               "unlocks": [
-                "Efficiency Exp Discount (-25%)",
                 "+6 Accessory Bag Slots",
                 "+4 SkyBlock XP"
               ]
@@ -1787,9 +1784,7 @@
               "tier": 4,
               "amountRequired": 1500,
               "unlocks": [
-                "Weather Wand Recipe",
                 "+6 Accessory Bag Slots",
-                "Personal Mining Compactor 4000 Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1797,7 +1792,7 @@
               "tier": 5,
               "amountRequired": 2500,
               "unlocks": [
-                "Travel Scroll to Deep Caverns Recipe",
+                "Enchanted Redstone Block Recipe",
                 "+6 Accessory Bag Slots",
                 "+4 SkyBlock XP"
               ]
@@ -1806,6 +1801,7 @@
               "tier": 6,
               "amountRequired": 5000,
               "unlocks": [
+                "Redstone Repulsor Recipe",
                 "+6 Accessory Bag Slots",
                 "+4 SkyBlock XP"
               ]
@@ -1814,7 +1810,6 @@
               "tier": 7,
               "amountRequired": 25000,
               "unlocks": [
-                "Enchanted Redstone Block Recipe",
                 "+6 Accessory Bag Slots",
                 "+4 SkyBlock XP"
               ]
@@ -1823,6 +1818,7 @@
               "tier": 8,
               "amountRequired": 100000,
               "unlocks": [
+                "Magnetic Talisman Recipe",
                 "+6 Accessory Bag Slots",
                 "+4 SkyBlock XP"
               ]
@@ -1831,6 +1827,7 @@
               "tier": 9,
               "amountRequired": 250000,
               "unlocks": [
+                "Liquid Tuning Recipe",
                 "+6 Accessory Bag Slots",
                 "+4 SkyBlock XP"
               ]
@@ -1917,13 +1914,14 @@
         },
         "COAL": {
           "name": "Coal",
-          "maxTiers": 10,
+          "maxTiers": 9,
           "tiers": [
             {
               "tier": 1,
               "amountRequired": 50,
               "unlocks": [
                 "Coal Minion Recipes",
+                "Smelting Talisman Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1932,7 +1930,6 @@
               "amountRequired": 100,
               "unlocks": [
                 "Beginner Mining Sack Recipe",
-                "Smelting Touch Exp Discount (-25%)",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1941,7 +1938,7 @@
               "amountRequired": 250,
               "unlocks": [
                 "Enchanted Coal Recipe",
-                "Haste Potion Recipe",
+                "Mine Affinity Talisman Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1949,7 +1946,7 @@
               "tier": 4,
               "amountRequired": 1000,
               "unlocks": [
-                "[Lvl 1] Wither Skeleton Recipe",
+                "Small Mining Sack Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1957,8 +1954,7 @@
               "tier": 5,
               "amountRequired": 2500,
               "unlocks": [
-                "Enchanted Charcoal Recipe",
-                "Small Mining Sack Recipe",
+                "[Lvl 1] Wither Skeleton Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1966,7 +1962,7 @@
               "tier": 6,
               "amountRequired": 5000,
               "unlocks": [
-                "Travel Scroll to the Gold Mine Recipe",
+                "Medium Mining Sack Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1975,7 +1971,7 @@
               "amountRequired": 10000,
               "unlocks": [
                 "Enchanted Coal Block Recipe",
-                "Medium Mining Sack Recipe",
+                "Enchanted Lava Bucket Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -1983,21 +1979,13 @@
               "tier": 8,
               "amountRequired": 25000,
               "unlocks": [
-                "Enchanted Lava Bucket Recipe",
+                "Large Mining Sack Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 9,
               "amountRequired": 50000,
-              "unlocks": [
-                "Large Mining Sack Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 10,
-              "amountRequired": 100000,
               "unlocks": [
                 "Large Enchanted Mining Sack Recipe",
                 "+4 SkyBlock XP"
@@ -2182,6 +2170,86 @@
             }
           ]
         },
+        "COPPER_INGOT": {
+          "name": "Copper Ingot",
+          "maxTiers": 9,
+          "tiers": [
+            {
+              "tier": 1,
+              "amountRequired": 50,
+              "unlocks": [
+                "Copper Minion Recipes",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 2,
+              "amountRequired": 100,
+              "unlocks": [
+                "Golemheart Ripper Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 3,
+              "amountRequired": 250,
+              "unlocks": [
+                "Enchanted Copper Ingot Recipe",
+                "Weather Wand Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 4,
+              "amountRequired": 1000,
+              "unlocks": [
+                "Autostep Talisman Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 5,
+              "amountRequired": 2500,
+              "unlocks": [
+                "Oxidizing Substance Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 6,
+              "amountRequired": 5000,
+              "unlocks": [
+                "Pocket Lightning Rod Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 7,
+              "amountRequired": 10000,
+              "unlocks": [
+                "Enchanted Copper Block Recipe",
+                "Exposed Pocket Lightning Rod Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 8,
+              "amountRequired": 25000,
+              "unlocks": [
+                "Weathered Pocket Lightning Rod Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 9,
+              "amountRequired": 50000,
+              "unlocks": [
+                "Oxidized Pocket Lightning Rod Recipe",
+                "+4 SkyBlock XP"
+              ]
+            }
+          ]
+        },
         "QUARTZ": {
           "name": "Nether Quartz",
           "maxTiers": 9,
@@ -2262,7 +2330,7 @@
         },
         "SAND": {
           "name": "Sand",
-          "maxTiers": 7,
+          "maxTiers": 9,
           "tiers": [
             {
               "tier": 1,
@@ -2276,6 +2344,7 @@
               "tier": 2,
               "amountRequired": 100,
               "unlocks": [
+                "Soul Sand Trade",
                 "+250 Mining Experience",
                 "+4 SkyBlock XP"
               ]
@@ -2284,39 +2353,55 @@
               "tier": 3,
               "amountRequired": 250,
               "unlocks": [
-                "Soul Sand Trade",
+                "Enchanted Sand Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 4,
-              "amountRequired": 500,
+              "amountRequired": 1000,
+              "unlocks": [
+                "Hard Glass Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 5,
+              "amountRequired": 2500,
               "unlocks": [
                 "Desert Biome Stick Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
-              "tier": 5,
-              "amountRequired": 1000,
-              "unlocks": [
-                "Enchanted Sand Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
               "tier": 6,
-              "amountRequired": 2500,
+              "amountRequired": 5000,
               "unlocks": [
-                "Burning Potion Recipe",
+                "+5,000 Mining Experience",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 7,
-              "amountRequired": 5000,
+              "amountRequired": 10000,
               "unlocks": [
-                "Hard Glass Recipe",
+                "Enchanted Glass Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 8,
+              "amountRequired": 25000,
+              "unlocks": [
+                "+25,000 Mining Experience",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 9,
+              "amountRequired": 50000,
+              "unlocks": [
+                "Bottle of Sand Recipe",
                 "+4 SkyBlock XP"
               ]
             }
@@ -2324,7 +2409,7 @@
         },
         "IRON_INGOT": {
           "name": "Iron Ingot",
-          "maxTiers": 12,
+          "maxTiers": 9,
           "tiers": [
             {
               "tier": 1,
@@ -2338,11 +2423,10 @@
               "tier": 2,
               "amountRequired": 100,
               "unlocks": [
-                "Golem Hat Recipe",
-                "Prospecting Helmet Recipe",
-                "Prospecting Chestplate Recipe",
-                "Prospecting Leggings Recipe",
-                "Prospecting Boots Recipe",
+                "Prospector Helmet Recipe",
+                "Prospector Chestplate Recipe",
+                "Prospector Leggings Recipe",
+                "Prospector Boots Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2350,7 +2434,8 @@
               "tier": 3,
               "amountRequired": 250,
               "unlocks": [
-                "Protection Exp Discount (-25%)",
+                "Enchanted Iron Ingot Recipe",
+                "Personal Deletor 4000 Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2358,7 +2443,10 @@
               "tier": 4,
               "amountRequired": 1000,
               "unlocks": [
-                "Enchanted Iron Ingot Recipe",
+                "Golem Helmet Recipe",
+                "Golem Chestplate Recipe",
+                "Golem Leggings Recipe",
+                "Golem Boots Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2366,7 +2454,7 @@
               "tier": 5,
               "amountRequired": 2500,
               "unlocks": [
-                "Budget Hopper Recipe",
+                "Personal Deletor 5000 Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2374,10 +2462,7 @@
               "tier": 6,
               "amountRequired": 5000,
               "unlocks": [
-                "Golem Armor Helmet Recipe",
-                "Golem Armor Chestplate Recipe",
-                "Golem Armor Leggings Recipe",
-                "Golem Armor Boots Recipe",
+                "Anomaly Detector Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2386,6 +2471,7 @@
               "amountRequired": 10000,
               "unlocks": [
                 "Enchanted Iron Block Recipe",
+                "Golem Sword Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2393,38 +2479,13 @@
               "tier": 8,
               "amountRequired": 25000,
               "unlocks": [
-                "Golem Sword Recipe",
+                "Personal Deletor 6000 Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 9,
               "amountRequired": 50000,
-              "unlocks": [
-                "Enchanted Hopper Recipe",
-                "Personal Deletor 4000 Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 10,
-              "amountRequired": 100000,
-              "unlocks": [
-                "Personal Deletor 5000 Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 11,
-              "amountRequired": 200000,
-              "unlocks": [
-                "Personal Deletor 6000 Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 12,
-              "amountRequired": 400000,
               "unlocks": [
                 "Personal Deletor 7000 Recipe",
                 "+4 SkyBlock XP"
@@ -2758,7 +2819,10 @@
               "tier": 2,
               "amountRequired": 100,
               "unlocks": [
-                "Execute Exp Discount (-25%)",
+                "Speckled Necklace Recipe",
+                "Speckled Cloak Recipe",
+                "Speckled Belt Recipe",
+                "Speckled Gauntlet Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2766,7 +2830,8 @@
               "tier": 3,
               "amountRequired": 250,
               "unlocks": [
-                "Portal to the Deep Caverns Recipe",
+                "Enchanted Diamond Recipe",
+                "Diamond Spreading Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2774,29 +2839,13 @@
               "tier": 4,
               "amountRequired": 1000,
               "unlocks": [
-                "Enchanted Diamond Recipe",
+                "Diamond Scales Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 5,
               "amountRequired": 2500,
-              "unlocks": [
-                "Critical Exp Discount (-25%)",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 6,
-              "amountRequired": 5000,
-              "unlocks": [
-                "Diamond Spreading Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 7,
-              "amountRequired": 10000,
               "unlocks": [
                 "Hardened Diamond Helmet Recipe",
                 "Hardened Diamond Chestplate Recipe",
@@ -2806,10 +2855,26 @@
               ]
             },
             {
+              "tier": 6,
+              "amountRequired": 5000,
+              "unlocks": [
+                "Crossguard Polish Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
+              "tier": 7,
+              "amountRequired": 10000,
+              "unlocks": [
+                "Enchanted Diamond Block Recipe",
+                "+4 SkyBlock XP"
+              ]
+            },
+            {
               "tier": 8,
               "amountRequired": 25000,
               "unlocks": [
-                "Enchanted Diamond Block Recipe",
+                "Diamond Flesh Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2828,7 +2893,7 @@
         },
         "COBBLESTONE": {
           "name": "Cobblestone",
-          "maxTiers": 10,
+          "maxTiers": 9,
           "tiers": [
             {
               "tier": 1,
@@ -2842,7 +2907,7 @@
               "tier": 2,
               "amountRequired": 100,
               "unlocks": [
-                "Stone Platform Recipe",
+                "Auto Smelter Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2850,8 +2915,8 @@
               "tier": 3,
               "amountRequired": 250,
               "unlocks": [
+                "Enchanted Cobblestone Recipe",
                 "[Lvl 1] Silverfish Recipe",
-                "Auto Smelter Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2859,7 +2924,7 @@
               "tier": 4,
               "amountRequired": 1000,
               "unlocks": [
-                "Enchanted Cobblestone Recipe",
+                "Haste Talisman Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2875,7 +2940,7 @@
               "tier": 6,
               "amountRequired": 5000,
               "unlocks": [
-                "+1,000 Mining Experience",
+                "Haste Ring Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2883,7 +2948,7 @@
               "tier": 7,
               "amountRequired": 10000,
               "unlocks": [
-                "Haste Ring Recipe",
+                "Hyper Furnace Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -2891,21 +2956,13 @@
               "tier": 8,
               "amountRequired": 25000,
               "unlocks": [
-                "Hyper Furnace Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 9,
-              "amountRequired": 40000,
-              "unlocks": [
                 "Haste Artifact Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
-              "tier": 10,
-              "amountRequired": 70000,
+              "tier": 9,
+              "amountRequired": 50000,
               "unlocks": [
                 "Super Compactor 3000 Recipe",
                 "+4 SkyBlock XP"
@@ -2979,7 +3036,7 @@
         },
         "GOLD_INGOT": {
           "name": "Gold Ingot",
-          "maxTiers": 10,
+          "maxTiers": 9,
           "tiers": [
             {
               "tier": 1,
@@ -2993,7 +3050,7 @@
               "tier": 2,
               "amountRequired": 100,
               "unlocks": [
-                "Cleaver Recipe",
+                "Golemheart Extractor Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -3001,61 +3058,55 @@
               "tier": 3,
               "amountRequired": 250,
               "unlocks": [
-                "+2,500 Mining Experience",
+                "Enchanted Gold Ingot Recipe",
+                "Fancy Sword Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 4,
-              "amountRequired": 500,
+              "amountRequired": 1000,
               "unlocks": [
-                "Portal to the Gold Mine Recipe",
+                "Golden Hopper Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 5,
-              "amountRequired": 1000,
+              "amountRequired": 2500,
               "unlocks": [
-                "Enchanted Gold Ingot Recipe",
+                "Scavenger Talisman Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 6,
-              "amountRequired": 2500,
+              "amountRequired": 5000,
               "unlocks": [
-                "Absorption Potion Recipe",
+                "Living Alloy Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 7,
-              "amountRequired": 5000,
+              "amountRequired": 10000,
               "unlocks": [
-                "Scavenger Exp Discount (-25%)",
+                "Enchanted Gold Block Recipe",
+                "Endless Bushel Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 8,
-              "amountRequired": 10000,
+              "amountRequired": 25000,
               "unlocks": [
-                "Enchanted Gold Block Recipe",
+                "Enchanted Golden Hopper Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 9,
-              "amountRequired": 25000,
-              "unlocks": [
-                "Fortune Exp Discount (-25%)",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 10,
-              "amountRequired": 500000,
+              "amountRequired": 50000,
               "unlocks": [
                 "Enchanted Clock Recipe",
                 "+4 SkyBlock XP"
@@ -3312,7 +3363,8 @@
               "tier": 3,
               "amountRequired": 250,
               "unlocks": [
-                "Magnetic Talisman Recipe",
+                "Enchanted Emerald Recipe",
+                "Ore Laser Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -3320,38 +3372,39 @@
               "tier": 4,
               "amountRequired": 1000,
               "unlocks": [
-                "Enchanted Emerald Recipe",
+                "Slimerald Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 5,
-              "amountRequired": 5000,
+              "amountRequired": 2500,
               "unlocks": [
-                "Emerald Ring Recipe",
+                "Emerald Talisman Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 6,
-              "amountRequired": 15000,
+              "amountRequired": 5000,
               "unlocks": [
-                "Access to /bank (Requires Cookie Buff)",
-                "Personal Bank Item Recipe",
+                "Trade Token Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 7,
-              "amountRequired": 30000,
+              "amountRequired": 10000,
               "unlocks": [
+                "Access to the Personal Bank (and /bank with Cookie Buff)",
                 "Enchanted Emerald Block Recipe",
+                "Emerald Ring Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 8,
-              "amountRequired": 50000,
+              "amountRequired": 25000,
               "unlocks": [
                 "Emerald Blade Recipe",
                 "+4 SkyBlock XP"
@@ -3359,12 +3412,12 @@
             },
             {
               "tier": 9,
-              "amountRequired": 100000,
+              "amountRequired": 50000,
               "unlocks": [
-                "Emerald Armor Helmet Recipe",
-                "Emerald Armor Chestplate Recipe",
-                "Emerald Armor Leggings Recipe",
-                "Emerald Armor Boots Recipe",
+                "Emerald Helmet Recipe",
+                "Emerald Chestplate Recipe",
+                "Emerald Leggings Recipe",
+                "Emerald Boots Recipe",
                 "+4 SkyBlock XP"
               ]
             }
@@ -3477,6 +3530,7 @@
               "amountRequired": 500,
               "unlocks": [
                 "Enchanted Ice Recipe",
+                "Box of Ice Bait Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -5142,6 +5196,7 @@
               "amountRequired": 250,
               "unlocks": [
                 "Portal to Birch Park Recipe",
+                "Moil Log Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -5781,7 +5836,10 @@
               "tier": 6,
               "amountRequired": 2000,
               "unlocks": [
-                "+2,000 Foraging Experience",
+                "Helmet of Growth Recipe",
+                "Chestplate of Growth Recipe",
+                "Leggings of Growth Recipe",
+                "Boots of Growth Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -5805,10 +5863,7 @@
               "tier": 9,
               "amountRequired": 25000,
               "unlocks": [
-                "Helmet of Growth Recipe",
-                "Chestplate of Growth Recipe",
-                "Leggings of Growth Recipe",
-                "Boots of Growth Recipe",
+                "+25,000 Foraging Experience",
                 "+4 SkyBlock XP"
               ]
             }
@@ -5821,11 +5876,11 @@
       "items": {
         "WATER_LILY": {
           "name": "Lily Pad",
-          "maxTiers": 11,
+          "maxTiers": 9,
           "tiers": [
             {
               "tier": 1,
-              "amountRequired": 10,
+              "amountRequired": 50,
               "unlocks": [
                 "Lily Pad Minion Recipes",
                 "+4 SkyBlock XP"
@@ -5833,23 +5888,23 @@
             },
             {
               "tier": 2,
-              "amountRequired": 50,
+              "amountRequired": 100,
               "unlocks": [
-                "Blobfish Hat Recipe",
+                "Small Fishing Sack Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 3,
-              "amountRequired": 100,
+              "amountRequired": 250,
               "unlocks": [
-                "Healing Talisman Recipe",
+                "Common Hook Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 4,
-              "amountRequired": 200,
+              "amountRequired": 500,
               "unlocks": [
                 "Enchanted Lily Pad Recipe",
                 "+4 SkyBlock XP"
@@ -5857,57 +5912,45 @@
             },
             {
               "tier": 5,
-              "amountRequired": 500,
+              "amountRequired": 1000,
               "unlocks": [
-                "Common Hook Recipe",
+                "Uncommon Hook Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 6,
-              "amountRequired": 1500,
+              "amountRequired": 2500,
               "unlocks": [
-                "Whale Bait Recipe",
+                "Rod of Champions Recipe",
+                "Medium Fishing Sack Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 7,
-              "amountRequired": 3000,
+              "amountRequired": 5000,
               "unlocks": [
-                "Rod of Champions Recipe",
+                "Rare Hook Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 8,
-              "amountRequired": 6000,
+              "amountRequired": 10000,
               "unlocks": [
-                "Healing Ring Recipe",
+                "Rod of Legends Recipe",
+                "Large Fishing Sack Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 9,
-              "amountRequired": 10000,
-              "unlocks": [
-                "Rod of Legends Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 10,
               "amountRequired": 25000,
               "unlocks": [
+                "Large Enchanted Fishing Sack Recipe",
+                "Epic Hook Recipe",
                 "Condensed Lily Pad Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 11,
-              "amountRequired": 50000,
-              "unlocks": [
-                "Frogspawn Bucket Recipe",
                 "+4 SkyBlock XP"
               ]
             }
@@ -5919,7 +5962,7 @@
           "tiers": [
             {
               "tier": 1,
-              "amountRequired": 10,
+              "amountRequired": 25,
               "unlocks": [
                 "Impaling Exp Discount (-25%)",
                 "+4 SkyBlock XP"
@@ -5927,7 +5970,7 @@
             },
             {
               "tier": 2,
-              "amountRequired": 25,
+              "amountRequired": 50,
               "unlocks": [
                 "Prismarine Blade Recipe",
                 "+4 SkyBlock XP"
@@ -5935,7 +5978,7 @@
             },
             {
               "tier": 3,
-              "amountRequired": 50,
+              "amountRequired": 75,
               "unlocks": [
                 "Enchanted Prismarine Shard Recipe",
                 "+4 SkyBlock XP"
@@ -5983,7 +6026,7 @@
               "tier": 1,
               "amountRequired": 20,
               "unlocks": [
-                "Squid Hat Recipe",
+                "Squid Minion Recipes",
                 "+4 SkyBlock XP"
               ]
             },
@@ -5991,7 +6034,8 @@
               "tier": 2,
               "amountRequired": 40,
               "unlocks": [
-                "Dark Bait Recipe",
+                "Pond Island Recipe",
+                "Squid Hat Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6031,7 +6075,7 @@
               "tier": 7,
               "amountRequired": 1500,
               "unlocks": [
-                "Angler Exp Discount (-25%)",
+                "Enchanted Ink Puddle Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6039,7 +6083,7 @@
               "tier": 8,
               "amountRequired": 2500,
               "unlocks": [
-                "Bait Ring Recipe",
+                "Angler Exp Discount (-25%)",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6055,14 +6099,14 @@
         },
         "RAW_FISH": {
           "name": "Raw Cod",
-          "maxTiers": 11,
+          "maxTiers": 9,
           "tiers": [
             {
               "tier": 1,
-              "amountRequired": 20,
+              "amountRequired": 25,
               "unlocks": [
-                "Fish Hat Recipe",
-                "Minnow Bait Recipe",
+                "Cod Minion Recipes",
+                "Beginner Fishing Sack Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6070,7 +6114,7 @@
               "tier": 2,
               "amountRequired": 50,
               "unlocks": [
-                "Fishing Minion Recipes",
+                "Basic Bait Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6086,7 +6130,8 @@
               "tier": 4,
               "amountRequired": 250,
               "unlocks": [
-                "Pond Island Recipe",
+                "Enchanted Raw Cod Recipe",
+                "Box of Basic Bait Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6094,6 +6139,7 @@
               "tier": 5,
               "amountRequired": 500,
               "unlocks": [
+                "Cod Sinker Recipe",
                 "Medium Bait Sack Recipe",
                 "+4 SkyBlock XP"
               ]
@@ -6102,7 +6148,8 @@
               "tier": 6,
               "amountRequired": 1000,
               "unlocks": [
-                "Enchanted Raw Cod Recipe",
+                "Bait Talisman Recipe",
+                "Large Bait Sack Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6110,13 +6157,13 @@
               "tier": 7,
               "amountRequired": 2500,
               "unlocks": [
-                "Large Bait Sack Recipe",
+                "Bait Ring Recipe",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 8,
-              "amountRequired": 15000,
+              "amountRequired": 5000,
               "unlocks": [
                 "Enchanted Cooked Cod Recipe",
                 "+4 SkyBlock XP"
@@ -6124,22 +6171,9 @@
             },
             {
               "tier": 9,
-              "amountRequired": 30000,
+              "amountRequired": 10000,
               "unlocks": [
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 10,
-              "amountRequired": 45000,
-              "unlocks": [
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 11,
-              "amountRequired": 60000,
-              "unlocks": [
+                "Bait Artifact Recipe",
                 "+4 SkyBlock XP"
               ]
             }
@@ -6147,13 +6181,13 @@
         },
         "RAW_FISH:3": {
           "name": "Pufferfish",
-          "maxTiers": 10,
+          "maxTiers": 9,
           "tiers": [
             {
               "tier": 1,
               "amountRequired": 20,
               "unlocks": [
-                "Spiked Bait Recipe",
+                "Pufferfish Minion Recipes",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6161,7 +6195,7 @@
               "tier": 2,
               "amountRequired": 50,
               "unlocks": [
-                "Beginner Fishing Sack Recipe",
+                "Spiked Bait Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6169,8 +6203,7 @@
               "tier": 3,
               "amountRequired": 100,
               "unlocks": [
-                "Pufferfish Hat Recipe",
-                "Spiked Hook Exp Discount (-25%)",
+                "Enchanted Pufferfish Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6178,8 +6211,7 @@
               "tier": 4,
               "amountRequired": 150,
               "unlocks": [
-                "Enchanted Pufferfish Recipe",
-                "Cleave Exp Discount (-25%)",
+                "Spiked Talisman Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6187,7 +6219,7 @@
               "tier": 5,
               "amountRequired": 400,
               "unlocks": [
-                "Small Fishing Sack Recipe",
+                "Enchanted Book (Spiked Hook VI) Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6195,7 +6227,7 @@
               "tier": 6,
               "amountRequired": 800,
               "unlocks": [
-                "Depth Strider Exp Discount (-25%)",
+                "Spiked Ring Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6203,7 +6235,7 @@
               "tier": 7,
               "amountRequired": 2400,
               "unlocks": [
-                "Medium Fishing Sack Recipe",
+                "Enchanted Cooked Pufferfish Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6219,15 +6251,7 @@
               "tier": 9,
               "amountRequired": 9000,
               "unlocks": [
-                "Large Fishing Sack Recipe",
-                "+4 SkyBlock XP"
-              ]
-            },
-            {
-              "tier": 10,
-              "amountRequired": 18000,
-              "unlocks": [
-                "Large Enchanted Fishing Sack Recipe",
+                "Spiked Atrocity Recipe",
                 "+4 SkyBlock XP"
               ]
             }
@@ -6335,6 +6359,7 @@
               "tier": 1,
               "amountRequired": 10,
               "unlocks": [
+                "Tropical Fish Minion Recipes",
                 "Tropical Fish Hat Recipe",
                 "+4 SkyBlock XP"
               ]
@@ -6384,6 +6409,7 @@
               "tier": 7,
               "amountRequired": 800,
               "unlocks": [
+                "Enchanted Cooked Tropical Fish Recipe",
                 "Tropical Cloak Recipe",
                 "+4 Small Sack of Sacks Slots",
                 "+4 SkyBlock XP"
@@ -6415,6 +6441,7 @@
               "tier": 1,
               "amountRequired": 20,
               "unlocks": [
+                "Salmon Minion Recipes",
                 "Salmon Hat Recipe",
                 "+4 SkyBlock XP"
               ]
@@ -6466,7 +6493,7 @@
               "tier": 7,
               "amountRequired": 2500,
               "unlocks": [
-                "+5,000 Fishing Experience",
+                "Box of Fish Bait Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6596,7 +6623,7 @@
           "tiers": [
             {
               "tier": 1,
-              "amountRequired": 10,
+              "amountRequired": 25,
               "unlocks": [
                 "Sea Lantern Hat Recipe",
                 "+4 SkyBlock XP"
@@ -6604,15 +6631,15 @@
             },
             {
               "tier": 2,
-              "amountRequired": 25,
+              "amountRequired": 50,
               "unlocks": [
-                "Light Bait Recipe",
+                "+500 Fishing Experience",
                 "+4 SkyBlock XP"
               ]
             },
             {
               "tier": 3,
-              "amountRequired": 50,
+              "amountRequired": 75,
               "unlocks": [
                 "Enchanted Prismarine Crystals Recipe",
                 "+4 SkyBlock XP"
@@ -6717,7 +6744,7 @@
               "tier": 8,
               "amountRequired": 10000,
               "unlocks": [
-                "Enchanted Clay Block Recipe",
+                "Enchanted Clay Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6737,9 +6764,9 @@
           "tiers": [
             {
               "tier": 1,
-              "amountRequired": 20,
+              "amountRequired": 25,
               "unlocks": [
-                "Sponge Trade",
+                "Sponge Minion Recipes",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6755,7 +6782,7 @@
               "tier": 3,
               "amountRequired": 100,
               "unlocks": [
-                "Sea Creature Talisman Recipe",
+                "Enchanted Sponge Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6763,7 +6790,7 @@
               "tier": 4,
               "amountRequired": 250,
               "unlocks": [
-                "Enchanted Sponge Recipe",
+                "Sea Creature Talisman Recipe",
                 "+4 SkyBlock XP"
               ]
             },
@@ -6785,7 +6812,7 @@
             },
             {
               "tier": 7,
-              "amountRequired": 1500,
+              "amountRequired": 2500,
               "unlocks": [
                 "Enchanted Wet Sponge Recipe",
                 "Stereo Pants Recipe",
@@ -6794,7 +6821,7 @@
             },
             {
               "tier": 8,
-              "amountRequired": 2000,
+              "amountRequired": 5000,
               "unlocks": [
                 "Sea Creature Artifact Recipe",
                 "+4 SkyBlock XP"
@@ -6802,7 +6829,7 @@
             },
             {
               "tier": 9,
-              "amountRequired": 4000,
+              "amountRequired": 10000,
               "unlocks": [
                 "Sponge Helmet Recipe",
                 "Sponge Chestplate Recipe",
