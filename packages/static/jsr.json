@@ -1,6 +1,6 @@
 {
   "name": "@hypixelic/static-constants",
-  "version": "2026.12.10",
+  "version": "2026.12.11",
   "license": "MIT",
   "exports": "./index.ts",
   "publish": {
