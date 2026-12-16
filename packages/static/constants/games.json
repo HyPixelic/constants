@@ -204,6 +204,7 @@
     },
     "PROTOTYPE": {
       "modeNames": {
+        "RAVENGARD_DUNGEON": "Ravengard Dungeon Solo",
         "RAVENGARD_DUNGEON_TRIO": "Ravengard Dungeon Trios",
         "RAVENGARD_TUTORIAL": "Ravengard Tutorial",
         "RAVENGARD_HUB": "Ravengard Hub"
