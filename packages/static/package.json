@@ -11,6 +11,6 @@
     "prettier:write": "pnpm dlx prettier --config ../../.prettierrc --ignore-path ../../.prettierignore .. --write"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
